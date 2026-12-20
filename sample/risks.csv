@@ -1,0 +1,3 @@
+id,asset,scenario,owner,treatment,review_date,likelihood,impact,residual_likelihood,residual_impact
+R-001,Backup system,Recovery tests are overdue,Infrastructure Lead,modify,2027-01-31,4,5,2,5
+R-002,Public website,Content outage during maintenance,Web Lead,retain,2027-02-15,3,2,3,2
